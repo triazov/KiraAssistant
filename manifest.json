@@ -1,12 +1,12 @@
 {
-  "version": "0.0.4",
-  "sha256": "",
+  "version": "0.0.2",
+  "sha256": "B59EF3ABDDC7EA1DB15791D28EF7214C03719B0982CB706FC7DD26ABDEE63CC7",
   "packages": {
-    "windows": "https://github.com/OWNER/REPO/releases/download/v0.0.4/kira_win_x64.zip"
+    "windows": "https://github.com/triazov/KiraAssistant/releases/download/v0.0.2/kira_win_x64_v0.0.2.zip"
   },
   "requirements": [
     "flet>=0.28.0",
-	"flet-desktop>=0.28.3",
+    "flet-desktop>=0.28.3",
     "edge-tts>=6",
     "sounddevice>=0.4",
     "numpy>=1.24",
