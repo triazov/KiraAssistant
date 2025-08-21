@@ -1,0 +1,22 @@
+{
+  "version": "0.0.4",
+  "sha256": "",
+  "packages": {
+    "windows": "https://github.com/OWNER/REPO/releases/download/v0.0.4/kira_win_x64.zip"
+  },
+  "requirements": [
+    "flet>=0.28.0",
+	"flet-desktop>=0.28.3",
+    "edge-tts>=6",
+    "sounddevice>=0.4",
+    "numpy>=1.24",
+    "pygame>=2.1",
+    "vosk",
+    "faster-whisper",
+    "pvleopard",
+    "webrtcvad",
+    "openai>=1.0",
+    "google-generativeai>=0.5",
+    "pywhatkit>=5.4"
+  ]
+}
